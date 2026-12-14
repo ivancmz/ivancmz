@@ -13,7 +13,6 @@ Embedded systems & firmware engineer in Zaragoza, Spain. I build the firmware fo
 
 - [py32cli](https://github.com/ivancmz/py32cli) — scriptable CLI to program and inspect Puya PY32 Cortex-M0 MCUs, built for CI and production lines
 - [ch32_loader](https://github.com/ivancmz/ch32_loader) — ESP-IDF component that programs CH32V30x RISC-V MCUs over UART from an ESP32
-- [esp32_bootloader_update](https://github.com/ivancmz/esp32_bootloader_update) — updating the ESP32 bootloader through an OTA update
 - [Iot.Device.Ft232R](https://github.com/ivancmz/Iot.Device.Ft232R) — FT232R UART/GPIO support for .NET IoT
 
 ## Elsewhere
